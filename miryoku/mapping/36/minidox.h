@@ -29,7 +29,8 @@ K20  K21  K22  K23  K24       K25  K26  K27  K28  K29 \
 
 // All keys on each hand (alphas and thumbs), for positional home row mods
 #define MIRYOKU_HOMEROWMODS_LEFT_POSITIONS 0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32
-#define MIRYOKU_HOMEROWMODS_RIGHT_POSITIONS 5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 33 34 35
+// Include 20, 21, 22 and 23 (z, x, c, v) to be able to do one-handed undo, cut, copy and paste.
+#define MIRYOKU_HOMEROWMODS_RIGHT_POSITIONS 5 6 7 8 9 15 16 17 18 19 20 21 22 23 25 26 27 28 29 33 34 35
 
 
 #endif
